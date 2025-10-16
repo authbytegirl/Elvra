@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elvra | Ecommerce Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+
+
+
+   <div class="header">
+    <div class="container">
+        <div class="navbar">
+        <div class="logo">
+            <img src="images/logo.jpg" width="125px">
+        </div>
+        <nav>
+            <ul id="MenuItems">
+                <li><a href="">Home</a></li>
+                <li><a href="">Products</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Account</a></li>
+            </ul>
+        </nav>
+        <img src="images/shopping-cart.png" width="30px" height="30px">
+        <img src="images/menu.png" class="menu-icon" onclick="menutoggle()">
+      </div>
+      <div class="row">
+        <div class="col-2">
+            <h1>The Essence Of Modern Luxury</h1>
+            <p></p>
+            <a href="" class="btn"> Explore Now &#8594</a>
+        </div>
+        <div class="col-2">
+            <img src="images/image1.jpg" alt="">
+        </div>
+      </div>
+    </div>
+    </div>
+
+<!----------- Feature Categories ----------->
+    <div class="categories">
+       <div class="small-conatiner">
+        <div class="row">
+        <div class="col-3">
+          <h3>Ethnic Wear</h3>
+          <img src="images/category1.jpg">
+        </div>
+        <div class="col-3">
+          <h3>Western Wear</h3>
+          <img src="images/category2.jpg">
+        </div>
+        <div class="col-3">
+          <h3>Formal Wear</h3>
+          <img src="images/category3.jpg">
+        </div>
+        </div>
+       </div>
+    </div>
+<!----------- Feature Products ----------->
+    <div class="small-conatiner">
+      <h2 class="title">Featured Products</h2>
+      <div class="row">
+        <div class="col-4">
+           <img src="images/product1.jpg">
+           <h4>Blue Satin Mermaid Dress</h4>
+           <div class="rating">
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star-o" ></i>
+           </div>
+           <p>$55.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product2.jpg">
+           <h4>Embroided Top Bottom Set</h4>
+           <div class="rating">
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+           </div>
+           <p>$80.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product3.jpg">
+           <h4>Formal Set</h4>
+           <div class="rating">
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star-o" ></i>
+           </div>
+           <p>$30.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product4.jpg">
+           <h4>White Anarkali Kurta Set</h4>
+           <div class="rating">
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star" ></i>
+            <i class="fa fa-star-o" ></i>
+           </div>
+           <p>$69.00</p>
+        </div>
+      </div>
+      <h2 class="title">Latest Products</h2>
+      <div class="row">
+        <div class="col-4">
+           <img src="images/product5.png">
+           <h4>Green and White Dress</h4>
+           <div class="rating">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+           </div>
+           <p>$35.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product9.jpg">
+           <h4>Pink Short Kurti</h4>
+           <div class="rating">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+           </div>
+           <p>$10.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product8.jpg">
+           <h4>Brown Top and White Skirt</h4>
+           <div class="rating">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+           </div>
+           <p>$40.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product11.jpg">
+           <h4>Bow Printed Blue Jeans</h4>
+           <div class="rating">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+           </div>
+           <p>$50.00</p>
+        </div>
+        <div class="row">
+        <div class="col-4">
+           <img src="images/product10.jpg">
+           <h4>White Designer Top</h4>
+           <div class="rating">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+           </div>
+           <p>$55.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product7.jpg">
+           <h4>Pink Saree</h4>
+           <div class="rating">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+           </div>
+           <p>$90.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product12.jpg">
+           <h4> Denims For Women</h4>
+           <div class="rating">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+           </div>
+           <p>$80.00</p>
+        </div>
+        <div class="col-4">
+           <img src="images/product6.jpg">
+           <h4>White Winter Top</h4>
+           <div class="rating">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <i class="fa fa-star-o" aria-hidden="true"></i>
+           </div>
+           <p>$39.00</p>
+        </div>
+      </div>
+      </div>
+    </div>  
+    
+<!----Offer---->
+<div class="offer">
+  <div class="small-container">
+    <div class="row">
+      <div class="col-2">
+        <img src="images/exclusive.jpg" class="offer-img">
+      </div>
+      <div class="col-2">
+        <p>Exclusively Available on Elvra</p>
+        <h1>Red Leather Jacket</h1>
+        <small>Classic Cropped design, big special lapel collar achieves a vintage look, short style with <br> the belted waist ensures your jacket stays tight to your body, two side pockets with zippers</small>
+        <a href="" class="btn">Buy Now &#8594</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--------- Testimonial Section ----------->  
+<div class="testimonial">
+  <div class="small-container">
+    <div class="row">
+      <div class="col-3">
+        <i class="fa fa-quote-left"></i>
+        <p>I'm actually impressed! The “leather” is really soft and smooth, and doesn't look blatantly fake. The color is exactly what I wanted for fall- not too white, not too warm, just the right amount of grey. Pretty similar to picture. Decent weight but not stiff and heavy. Looks good opened or closed. I’m pairing it with a silk and lace slip dress, and I think the vibe I’m going for will be spot on!</p>
+        <div class="rating">
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+        </div>
+        <img src="images/user-1.jpg" alt="Carol Ryff">
+        <h3>Carol Ryff</h3>
+      </div>
+
+      <div class="col-3">
+        <i class="fa fa-quote-left"></i>
+        <p>I had no intention of loving this as much as I do. It's really nice. The material has a leather/suede-ish look? Not sure how to describe it. It doesn't have that plastic-like faux leather material if that makes more sense. This is softer and much nicer quality. It's a lovely transition jacket and I will be getting a ton of use out of it. </p>
+        <div class="rating">
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star-o"></i>
+        </div>
+        <img src="images/user-2.jpg" alt="Vanessaa Koh">
+        <h3>Vanessaa Koh</h3>
+      </div>
+
+      <div class="col-3">
+        <i class="fa fa-quote-left"></i>
+        <p>So this is a pretty amazing I would fully call it vegan leather jacket. It feels so real to the touch and so soft that you honestly can’t tell the difference, the quality is exceptional. Lined on the inside and is very well done. The zippers are well set and they work really well. Overall, the fit is true to size and the style and color are absolutely high-quality. .</p>
+        <div class="rating">
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star-half-o"></i>
+          <i class="fa fa-star-o"></i>
+        </div>
+        <img src="images/user-3.jpg" alt="Rachel">
+        <h3>Rachel</h3>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!------ brands ----->
+<div class="brands">
+  <div class="small-container">
+    <div class="row">
+      <div class="col-5">
+        <img src="images/logo-godrej.jpg">
+      </div>
+      <div class="col-5">
+        <img src="images/logo-oppo.jpg">
+      </div>
+      <div class="col-5">
+        <img src="images/logo-paypal.jpg">
+      </div>
+      <div class="col-5">
+        <img src="images/logo-coca-cola.jpg">
+      </div>
+      <div class="col-5">
+        <img src="images/logo-philips.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-------- footer ---------->
+<div class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col-1">
+        <h3> Download Our App</h3>
+        <p> Download App for Android and ios mobile phones.</p>
+        <div class="app-logo">
+          <img src="images/play-store.jpg">
+          <img src="images/app-store.jpg">
+        </div>
+      </div>
+      <div class="footer-col-2">
+        <img src="images/logo.jpg" alt="">
+        <p>Elvra celebrates individuality and self-expression. From classic staples to statement pieces, we’re here to make every woman’s style story shine</p>
+      </div>
+      <div class="footer-col-3">
+        <h3>Useful Links</h3>
+        <ul>
+          <li>Coupons</li>
+          <li>Blog Post</li>
+          <li>Return Policy</li>
+          <li>Join Affiliate</li>
+        </ul> 
+      </div>
+      <div class="footer-col-4">
+        <h3>Follow Us</h3>
+        <ul>
+          <li>Facebook</li>
+          <li>Twitter</li>
+          <li>Instagram</li>
+          <li>Youtube</li>
+        </ul> 
+      </div>
+    </div>
+    <hr>
+      <p class="copyright">Copyright 2025 - Elvra  </p>
+  </div>
+</div>
+<!------- js for toggle menu ------->
+<script>
+  var MenuItems = document.getElementById("MenuItems");
+
+  MenuItems.style.maxHeight = "0px";
+  function menutoggle(){
+    if(MenuItems.style.maxHeight = "0px" )
+       {
+        MenuItems.style.maxHeight = "200px"
+       }
+    else{
+      MenuItems.style.maxHeight = "0px"
+      }
+  }
+</script>
+</body>
+</html>
